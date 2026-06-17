@@ -7,7 +7,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const descriptionDisplay = document.getElementById("description");
   const errorMessage = document.getElementById("error-message");
 
-  const API_KEY = "14150db3c4f184f97a1de2c92d4848da";
+  const API_KEY = ""; // Add your own API Key from Open Weather
 
   getWeatherBtn.addEventListener("click", async () => {
     let city = cityInput.value.trim();
